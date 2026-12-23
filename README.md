@@ -2,7 +2,7 @@
 
 2nd Year Computer Science Undergraduate at Colorado School of Mines || 
 Game Developer in Unreal Engine (5.8) || \
-"Traveling the world is the best step one can take towards personal and social gratification."
+"To travel the world is to actualize your true self."
 
 
 <!--
